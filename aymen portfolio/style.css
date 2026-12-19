@@ -1,0 +1,399 @@
+:root {
+    --background: #f7f8fc;
+    --background-light: #edf2f8;
+    --card: #ffffff;
+    --primary: #2864b4;
+    --text: #243247;
+    --muted: #64748b;
+    --border: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #172b4d;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-link {
+    color: var(--muted);
+    margin-left: 12px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary);
+}
+
+/* ACCUEIL */
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 0;
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 70px);
+    font-weight: bold;
+    color: #172b4d;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero h2 {
+    font-size: 23px;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 580px;
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.profile-photo {
+    width: 270px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 4px solid white;
+    box-shadow: 0 8px 25px rgba(23, 43, 77, 0.12);
+}
+
+.photo-caption {
+    margin-top: 15px;
+    color: var(--muted);
+}
+
+/* BOUTONS */
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background: #1d4f91;
+    border-color: #1d4f91;
+}
+
+.btn-outline-primary {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 85px 0;
+}
+
+.light-section {
+    background: var(--background-light);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title p {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    color: #172b4d;
+    font-size: 34px;
+    margin-top: 10px;
+}
+
+/* À PROPOS */
+
+.about-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.about-card h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.about-card p {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+/* COMPÉTENCES */
+
+.skill-card {
+    height: 100%;
+    padding: 28px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+}
+
+.skill-card span {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.skill-card h3 {
+    color: #172b4d;
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* DIPLÔMES */
+
+.timeline-card {
+    height: 100%;
+    background: var(--card);
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary);
+}
+
+.date {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.timeline-card h3 {
+    color: #172b4d;
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.timeline-card p {
+    color: var(--muted);
+}
+
+/* PAGE TITRE */
+
+.page-banner {
+    background: var(--background-light);
+    padding: 75px 0;
+}
+
+.page-banner h1 {
+    color: #172b4d;
+    font-size: 42px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.page-banner p:last-child {
+    color: var(--muted);
+}
+
+/* PROJETS */
+
+.project-card {
+    background: var(--card);
+    padding: 35px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+}
+
+.project-number {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.project-card h2 {
+    color: #172b4d;
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.project-card p {
+    color: var(--muted);
+}
+
+.project-tech {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.project-tag {
+    display: inline-block;
+    background: #eaf2fc;
+    color: var(--primary);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin: 3px;
+}
+
+/* CONTACT */
+
+.contact-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.contact-card h2 {
+    color: #172b4d;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.form-label {
+    color: var(--text);
+    font-weight: bold;
+}
+
+.form-control {
+    padding: 12px;
+    border-color: var(--border);
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.2rem rgba(40, 100, 180, 0.12);
+}
+
+.contact-info {
+    margin-top: 30px;
+    text-align: center;
+    color: var(--muted);
+}
+
+.contact-info a {
+    color: var(--primary);
+}
+
+#confirmation {
+    color: #21865b;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #172b4d;
+    color: white;
+    padding: 25px 0;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.footer a {
+    color: white;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .hero {
+        text-align: center;
+        padding: 60px 0;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .profile-photo {
+        width: 210px;
+        height: 250px;
+    }
+
+    .section {
+        padding: 60px 15px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+    .footer .container {
+        justify-content: center !important;
+        gap: 10px;
+    }
+    img[alt="Photo de Aymen"] {
+  width: 300px;
+  height: 300px;
+  max-width: 100%;
+  object-fit: cover;
+  border-radius: 50%; /* dawra; 7ot 20px ken t7eb coins arrondis */
+}
+}
